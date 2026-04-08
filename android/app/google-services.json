@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "370106523995",
+    "project_id": "dogwood-concept-451302-j8",
+    "storage_bucket": "dogwood-concept-451302-j8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:370106523995:android:c3f88f8915508d61aefa7e",
+        "android_client_info": {
+          "package_name": "com.focus.study"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "370106523995-9ceeb05gb36k52c9ho8ng33a1vkhitmk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.focus.study",
+            "certificate_hash": "b2e083e04df1d5cea21c1f2f3b16acdf00335edb"
+          }
+        },
+        {
+          "client_id": "370106523995-0q1aou0m0u4b1k1lr83709oplo5fdaaq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHTHIrt0JcBBTc6uDl1SCP9MqeenxggKM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "370106523995-0q1aou0m0u4b1k1lr83709oplo5fdaaq.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
